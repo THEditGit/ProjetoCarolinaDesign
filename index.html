@@ -174,17 +174,17 @@
 
   /* CTA */
   .cta{padding-top:0}
-  .cta-card{background:var(--cafe);border-radius:28px;padding:84px 40px;position:relative;overflow:hidden;color:var(--nude);text-align:center}
-  .cta-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(214,179,113,.3);border-radius:20px;pointer-events:none}
-  .cta-card::after{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-220px;background:radial-gradient(circle,rgba(214,179,113,.16),transparent 65%);pointer-events:none}
-  .cta-logo{width:min(230px,58%);margin:0 auto 30px;position:relative}
-  .cta h2{color:var(--white);max-width:18ch;margin:0 auto 18px;position:relative}
-  .cta p{color:#cdb9a6;max-width:52ch;margin:0 auto 36px;font-weight:300;position:relative}
+  .cta-card{background:linear-gradient(160deg,#f6eee4 0%,#eadccb 100%);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:28px;padding:84px 40px;position:relative;overflow:hidden;color:var(--brown);text-align:center}
+  .cta-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(176,132,60,.35);border-radius:20px;pointer-events:none}
+  .cta-card::after{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-220px;background:radial-gradient(circle,rgba(255,253,250,.7),transparent 65%);pointer-events:none}
+  .cta-logo{width:min(230px,58%);margin:0 auto 30px;position:relative;filter:brightness(.72) saturate(1.15) contrast(1.1)}
+  .cta h2{color:var(--cafe);max-width:18ch;margin:0 auto 18px;position:relative}
+  .cta p{color:var(--muted);max-width:52ch;margin:0 auto 36px;font-weight:300;position:relative}
   .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;position:relative}
-  .cta .btn-line{color:var(--gold-soft);border-color:rgba(214,179,113,.55)}
-  .cta .btn-line:hover{background:var(--gold-2);color:var(--cafe);border-color:var(--gold-2)}
-  .cta-phone{margin-top:28px;font-size:.78rem;letter-spacing:.18em;color:#b7a290;position:relative}
-  .cta-phone a{color:var(--gold-soft)}
+  .cta .btn-line{color:var(--cafe);border-color:var(--gold)}
+  .cta .btn-line:hover{background:var(--cafe);color:var(--gold-soft);border-color:var(--cafe)}
+  .cta .cta-phone{margin:28px auto 0;font-size:.78rem;letter-spacing:.18em;color:var(--muted);position:relative}
+  .cta-phone a{color:var(--gold);font-weight:500}
 
   /* footer */
   footer{background:var(--cafe);color:#b7a290;padding:64px 0 30px;font-size:.86rem;font-weight:300}
